@@ -1,0 +1,17 @@
+[
+  {
+    "name": "supported",
+    "answer": "Customers may request a refund within 30 days of purchase.",
+    "expected": ["supported"]
+  },
+  {
+    "name": "unsupported",
+    "answer": "Return shipping is free.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "mixed",
+    "answer": "Customers may request a refund within 30 days of purchase, but return shipping is free.",
+    "expected": ["supported", "unsupported"]
+  }
+]
